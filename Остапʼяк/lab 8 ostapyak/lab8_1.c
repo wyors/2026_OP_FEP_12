@@ -11,7 +11,7 @@ int* generateArray10(void) {
 }
 
 int main(void) {
-    srand((unsigned int)time(NULL)); // Викликається один раз
+    srand((unsigned int)time(NULL)); 
 
     int *mas = generateArray10();
     printf("Масив з 10 випадкових чисел [0..99]:\n");
